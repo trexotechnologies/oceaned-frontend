@@ -1,0 +1,15 @@
+export { default as OceanedWhiteLogo } from "./logo";
+export { default as OceanedBlueLogo } from "./logocolored";
+export { default as SupportIcon } from "./support";
+export { default as AddBusinessIcon } from "./add-business";
+export { default as MobileIcon } from "./mobile";
+export { default as QuickSetupIcon } from "./setup";
+export { default as AffordablePlanIcon } from "./plan";
+export { default as InstagramIcon } from "./instagram";
+export { default as WhatsappIcon } from "./whatsapp";
+export { default as AdmissionIcon } from "./admission-application";
+export { default as CoverLetterIcon } from "./cover";
+export { default as ConsultIcon } from "./consult";
+export { default as CvIcon } from "./cv";
+export { default as PurposeIcon } from "./purpose";
+export { default as LinkedInIcon } from "./id";
