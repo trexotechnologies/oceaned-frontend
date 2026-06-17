@@ -10,6 +10,14 @@ const Navmenu = ({
 }) => {
   const items = [
     {
+      key: "/",
+      label: "Home",
+    },
+    {
+      key: "/blog",
+      label: "Blog",
+    },
+    {
       key: "https://www.instagram.com/oceanedstudy_abroad/",
       label: "Instagram",
     },

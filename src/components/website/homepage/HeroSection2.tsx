@@ -77,8 +77,8 @@ function HeroSection() {
                   />
                 </p>
 
-                <Link href="https://selar.com/p70255" className="text-sm">
-                  <Button variant="default" size="lg" className="text-white">
+                <Link href="https://selar.com/p70255" className="text-sm cursor-pointer">
+                  <Button variant="default" size="lg" className="text-white cursor-pointer">
                     Book a Consultation
                   </Button>
                 </Link>

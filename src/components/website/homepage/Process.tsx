@@ -26,7 +26,7 @@ function Process() {
               <Button
                 data-aos="fade-up"
                 data-aos-delay="200"
-                className="my-8"
+                className="my-8 cursor-pointer"
                 size="lg"
               >
                 Get Started

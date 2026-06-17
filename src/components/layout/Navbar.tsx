@@ -1,5 +1,5 @@
 // import { Button } from "@/components/ui/button";
-import Separator from "@/components/ui/separator";
+import { Separator } from "@/components/ui/separator";
 import { Sheet, SheetContent, SheetTrigger } from "@/components/ui/sheet";
 // import { useAuth } from "@hooks/useAuth";
 // import useNavBg from "@/hooks/useNavBg";
@@ -52,7 +52,7 @@ const Navbar = () => {
                 <SheetContent>
                   <div className="w-full p-10">
                     <Navmenu dir="col" onClick={closeDrawer} />
-                    <Separator bg="border-slate-950 opacity-50" />
+                    <Separator className="my-4 bg-slate-950/50" />
 
                     {/* <div className="flex flex-col items-start justify-start gap-3 lg:hidden">
                       <Link href="https://tradia-merchant-frontend.dev.tradia.store/auth/login">
@@ -74,6 +74,18 @@ const Navbar = () => {
           </div>
 
           <div className="hidden items-center justify-center gap-8 lg:flex">
+            <Link
+              href="/"
+              className="text-lg font-medium text-white/90 transition-colors hover:text-white"
+            >
+              Home
+            </Link>
+            <Link
+              href="/blog"
+              className="text-lg font-semibold text-white transition-colors hover:text-white/80"
+            >
+              Blog
+            </Link>
             <Link href="https://www.instagram.com/oceanedstudy_abroad/">
               <div className="flex items-center gap-2 text-white">
                 <InstagramIcon />
